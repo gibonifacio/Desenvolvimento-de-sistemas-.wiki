@@ -17,10 +17,15 @@ Estudantes, vestibulandos e professores, em que todos poderão
 5. Descreva, em linhas gerais, quais as principais etapas necessárias para construir esse produto
 
 Primeiro: comunicação com os possíveis usuários, para entender suas reais necessidades.
+
 Segundo: desenvolver um esboço do produto e analisar os requisitos para a construção.
-Terceiro: dividir as tarefas entre as equipes qualificadas e discutir o que é preciso para funcionar o projeto. 
+
+Terceiro: dividir as tarefas entre as equipes qualificadas e discutir o que é preciso para funcionar o projeto.
+ 
 Quarto: começar a construção do projeto.
-Quinto: implantação do sistema.
+
+Quinto: implementação do sistema.
+
 Sexto: manutenção constante do projeto.
 
 
